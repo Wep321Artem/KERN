@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Servicecs\**" />
+    <EmbeddedResource Remove="Servicecs\**" />
+    <None Remove="Servicecs\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Handlers\Command\" />
+    <Folder Include="Handlers\Query\" />
+    <Folder Include="QueryModels\" />
+    <Folder Include="CommandModels\" />
+    <Folder Include="RepositoryAbstruct\" />
+    <Folder Include="ServicesAbstractions\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="15.0.0" />
+    <PackageReference Include="MediatR.Contracts" Version="2.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\Domain.csproj" />
+  </ItemGroup>
+
+</Project>

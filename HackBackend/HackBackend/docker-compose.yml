@@ -1,0 +1,92 @@
+services:
+  hackbackend-db:
+    image: postgres:15-alpine
+    container_name: hackbackend_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: hackbackend
+      POSTGRES_USER: hackbackend
+      POSTGRES_PASSWORD: hackbackend
+    ports:
+      - "5434:5432"
+    volumes:
+      - hackbackend_pgdata:/var/lib/postgresql/data
+      - ./docker/postgres/init-analytics.sql:/docker-entrypoint-initdb.d/02-analytics.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hackbackend -d hackbackend"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  hackbackend-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hackbackend_api
+    restart: unless-stopped
+    depends_on:
+      hackbackend-db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__HackBackend: Host=hackbackend-db;Port=5432;Database=hackbackend;Username=hackbackend;Password=hackbackend
+      ConnectionStrings__HackBackendAnalytics: Host=hackbackend-db;Port=5432;Database=hackbackend_analytics;Username=hackbackend;Password=hackbackend
+      AnalyticsExtract__ApiUrl: http://kant-doc:8000/api/dwh-extract
+      DocumentHints__BaseUrl: http://kant-doc:8000
+      AnalyticsExtract__Limit: "1200"
+      AnalyticsExtract__ModelLimit: "0"
+    ports:
+      - "8080:8080"
+
+  kant-doc:
+    build:
+      context: D:/HackAI
+      dockerfile: Dockerfile
+    container_name: kant_doc
+    restart: unless-stopped
+    depends_on:
+      - hackbackend-api
+    environment:
+      HACK_API_URL: http://hackbackend-api:8080
+      HACK_API_EMAIL: kant@hack.local
+      HACK_API_PASSWORD: kant-doc-pass
+      OLLAMA_URL: http://host.docker.internal:11434
+      REGIONAL_SAMPLES_DIR: /data/regional_samples
+      HINTS_THRESHOLD: "0.78"
+      CURRENT_REGION: Калининградская область
+    volumes:
+      - D:/HackAI:/app
+      - D:/HackAI/data/regional_samples:/data/regional_samples
+      - D:/AI/models--MintplexLabs--multilingual-e5-small/snapshots/4fd851a90ba06323d9428739c08ff91b09a1bfbe:/root/models/multilingual-e5-small:ro
+    ports:
+      - "8000:8000"
+
+  lint-max:
+    build:
+      context: D:/Hack/HackMax
+      dockerfile: Dockerfile
+    container_name: lint_max
+    restart: unless-stopped
+    depends_on:
+      - hackbackend-api
+    environment:
+      MAX_UPDATES_MODE: polling
+      MAX_BOT_TOKEN: ${MAX_BOT_TOKEN}
+      MAX_WEBHOOK_HOST: 0.0.0.0
+      MAX_WEBHOOK_PORT: "8080"
+      MAX_ROOT_CA_PATH: /app/certs/russian_trusted_root_ca.pem
+      MAX_MARKER_PATH: /app/data/updates.marker
+      LINT_API_BASE_URL: http://hackbackend-api:8080
+      LINT_API_TOKEN: ${LINT_API_TOKEN:-}
+      LINT_API_TIMEOUT: "30"
+      LINT_SEARCH_LIMIT: "5"
+      BOT_RESET_HOURS: "12"
+    volumes:
+      - lint_max_data:/app/data
+    ports:
+      - "8081:8080"
+
+volumes:
+  hackbackend_pgdata:
+  lint_max_data:

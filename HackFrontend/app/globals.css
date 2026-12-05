@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --brand-soft: color-mix(in srgb, var(--brand) 14%, #fff);
+  --brand-soft-strong: color-mix(in srgb, var(--brand) 24%, #fff);
+  --brand-mist: color-mix(in srgb, var(--brand) 8%, #fff);
+  --brand-border: color-mix(in srgb, var(--brand) 48%, #fff);
+  --brand-ring: color-mix(in srgb, var(--brand) 28%, transparent);
+  --brand-glow: color-mix(in srgb, var(--brand) 24%, transparent);
+  --brand-on-dark: color-mix(in srgb, #fff 78%, var(--brand));
+  --brand-on-dark-muted: color-mix(in srgb, #fff 64%, var(--brand));
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
