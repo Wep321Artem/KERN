@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+models/
+tessdata/
+__pycache__/
+*.pyc
+.env
+*.building
+*.sqlite-journal
+smoke.sqlite
+search_index/
+~$*

@@ -1,0 +1,196 @@
+[
+  {
+    "act_type": "Постановление",
+    "date": "2020-05-27",
+    "number": "328",
+    "place": "Калининград",
+    "signer_name": "А.А. Алиханов",
+    "signer_position": "Губернатор Калининградской области",
+    "effective_text": "Постановление вступает в силу со дня его подписания и подлежит официальному опубликованию.",
+    "has_basis": true,
+    "repeal_kind": "none",
+    "has_cofinancing": false,
+    "topic": "бюджет",
+    "operative": [
+      {
+        "kind": "measure_cancelled",
+        "text": "Внести в постановление Правительства Калининградской области от 27 мая 2020 года № 328 «О выделении денежных средств» изменения согласно приложению."
+      }
+    ],
+    "amounts": [],
+    "funding": [],
+    "addressees": [],
+    "file": "na_p1001_2020.pdf",
+    "model_status": "ok",
+    "fragments": 6
+  },
+  {
+    "act_type": "Постановление",
+    "date": "2020-07-02",
+    "number": "445",
+    "place": "Калининград",
+    "signer_name": "А.А. Алиханов",
+    "signer_position": "Губернатор Калининградской области",
+    "effective_text": "Постановление вступает в силу со дня его подписания и подлежит официальному опубликованию.",
+    "has_basis": true,
+    "repeal_kind": "none",
+    "has_cofinancing": false,
+    "topic": "бюджет",
+    "operative": [
+      {
+        "kind": "provision",
+        "text": "Внести в постановление Правительства Калининградской области от 02 июля 2020 года № 445 «О выделении денежных средств» следующее изменение:"
+      },
+      {
+        "kind": "measure_cancelled",
+        "text": "в абзаце первом пункта 1 слова «ЗО декабря 2020 года» заменить словами «О 1 апреля 2021 года»."
+      }
+    ],
+    "amounts": [],
+    "funding": [],
+    "addressees": [],
+    "file": "na_p1002_2020.pdf",
+    "model_status": "ok",
+    "fragments": 7
+  },
+  {
+    "act_type": "Постановление",
+    "date": "2024-07-15",
+    "number": "291-п",
+    "place": "Калининград",
+    "signer_name": "Правительство Калининградской области",
+    "signer_position": "не указано",
+    "effective_text": "Об утверждении положения о региональной системе оповещения населения Калининградской области и признании утратившими силу некоторых постановлений Правительства Калининградской области",
+    "has_basis": false,
+    "repeal_kind": "partial",
+    "has_cofinancing": false,
+    "topic": "иное",
+    "operative": [
+      {
+        "kind": "measure_introduced",
+        "text": "Об утверждении положения о региональной системе оповещения населения Калининградской области"
+      }
+    ],
+    "amounts": [],
+    "funding": [],
+    "addressees": [],
+    "file": "na_p291_2024.pdf",
+    "model_status": "ok",
+    "fragments": 2
+  },
+  {
+    "act_type": "Постановление",
+    "date": "2025-12-23",
+    "number": "480-п",
+    "place": "Калининград",
+    "signer_name": "Правительство Калининградской области",
+    "signer_position": "не указано",
+    "effective_text": "О дополнительной разовой мере социальной поддержки в 2026 году в виде единовременной выплаты ветеранам становления Калининградской области в связи с 80-летием со дня образования Калининградской области",
+    "has_basis": true,
+    "repeal_kind": "none",
+    "has_cofinancing": false,
+    "topic": "иное",
+    "operative": [
+      {
+        "kind": "measure_introduced",
+        "text": "О дополнительной разовой мере социальной поддержки в 2026 году в виде единовременной выплаты ветеранам становления Калининградской области в связи с 80-летием со дня образования Калининградской области"
+      }
+    ],
+    "amounts": [],
+    "funding": [],
+    "addressees": [],
+    "file": "na_p480_2025.pdf",
+    "model_status": "ok",
+    "fragments": 2
+  },
+  {
+    "act_type": "",
+    "date": "2019-05-31",
+    "number": "2",
+    "place": "Калининград",
+    "signer_name": "",
+    "signer_position": "",
+    "effective_text": "",
+    "has_basis": false,
+    "repeal_kind": "none",
+    "has_cofinancing": false,
+    "topic": "иное",
+    "operative": [],
+    "amounts": [],
+    "funding": [],
+    "addressees": [],
+    "file": "na_p832_2020.pdf",
+    "model_status": "unavailable",
+    "fragments": 9
+  },
+  {
+    "act_type": "Постановление",
+    "date": "2020-07-13",
+    "number": "189-ФЗ",
+    "place": "Калининград",
+    "signer_name": "Правительство Калининградской области",
+    "signer_position": "",
+    "effective_text": "Постановление вступает в силу со дня его официального опубликования.",
+    "has_basis": true,
+    "repeal_kind": "none",
+    "has_cofinancing": false,
+    "topic": "бюджет",
+    "operative": [
+      {
+        "kind": "measure_introduced",
+        "text": "Установить методику распределения иных межбюджетных трансфертов из областного бюджета и правила их предоставления местным бюджетам в целях финансового обеспечения исполнения муниципального социального заказа на оказание муниципальных услуг в соответствии с социальным сертификатом на реализацию дополнительных общеразвивающих программ для детей (за исключением дополнительных предпрофессиональных программ в области искусств) согласно приложению."
+      }
+    ],
+    "amounts": [],
+    "funding": [],
+    "addressees": [],
+    "file": "na_p9_2024.pdf",
+    "model_status": "ok",
+    "fragments": 51
+  },
+  {
+    "act_type": "Распоряжение",
+    "date": "2023-03-14",
+    "number": "63",
+    "place": "Калининград",
+    "signer_name": "Правительство Калининградской области",
+    "signer_position": "не указано",
+    "effective_text": "",
+    "has_basis": false,
+    "repeal_kind": "none",
+    "has_cofinancing": false,
+    "topic": "иное",
+    "operative": [],
+    "amounts": [],
+    "funding": [],
+    "addressees": [],
+    "file": "na_rp63_2023.pdf",
+    "model_status": "ok",
+    "fragments": 1
+  },
+  {
+    "act_type": "Постановление",
+    "date": "1999-10-06",
+    "number": "184-ФЗ",
+    "place": "Калининград",
+    "signer_name": "А.А. Алиханов",
+    "signer_position": "Губернатор Калининградской области",
+    "effective_text": "Указ вступает в силу со дня подписания и подлежит официальному опубликованию.",
+    "has_basis": true,
+    "repeal_kind": "none",
+    "has_cofinancing": false,
+    "topic": "кадры",
+    "operative": [
+      {
+        "kind": "measure_cancelled",
+        "text": "исключить из состава Правительства Калининградской области А.Н. Силанова."
+      }
+    ],
+    "amounts": [],
+    "funding": [],
+    "addressees": [],
+    "file": "na_u41_2021.pdf",
+    "model_status": "ok",
+    "fragments": 6
+  }
+]
